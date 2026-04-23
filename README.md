@@ -1,0 +1,1 @@
+# tana_palace_hotel
